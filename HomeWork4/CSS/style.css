@@ -1,0 +1,114 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  padding: 20px;
+}
+
+.task {
+  background: #ffffff;
+  padding: 20px;
+  margin-bottom: 24px;
+  border-radius: 8px;
+}
+
+/* =========================================
+   Задание №1: Стилизация ссылок при :hover
+   ========================================= */
+.nav-links a {
+  display: inline-block;
+  margin-right: 12px;
+  padding: 8px 16px;
+  color: #1a56db;
+  background-color: #ebf2ff;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffffff;
+  background-color: #1a56db;
+}
+
+/* =========================================
+   Задание №2: Стилизация первого элемента
+   ========================================= */
+.custom-list li:first-child {
+  color: #d97706;
+  font-weight: bold;
+  padding-left: 10px;
+  border-left: 4px solid #d97706;
+  margin-bottom: 8px;
+}
+
+.cards p:first-child {
+  color: #059669;
+  background-color: #ecfdf5;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+/* =========================================
+   Задание №3: Фоновое изображение
+   ========================================= */
+.bg-image-box {
+  color: #000000;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #334155;
+  background-image: url("./../Images/image.png");
+  height: 750px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  font-size: 26px;
+}
+
+/* =========================================
+   Задание №4: Градиентный фон
+   ========================================= */
+.gradient-linear {
+  height: 290px;
+  margin-bottom: 16px;
+  color: #ffffff;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #2563eb 0%, #7c3aed 50%, #db2777 100%);
+}
+
+.gradient-radial {
+  height: 290px;
+  color: #ffffff;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: radial-gradient(circle, #10b981 0%, #047857 65%, #064e3b 100%);
+}
+
+/* =========================================
+   Задание №5: Повторяющийся фоновый паттерн
+   ========================================= */
+.pattern-box {
+  height: 200px;
+  color: #111827;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #e2e8f0;
+
+  background-image: url("./../Images/images.png"), linear-gradient(135deg, #e0f2fe, #bae6fd);
+  background-repeat: repeat, no-repeat;
+  background-size: 50px 50px, cover;  
+}
