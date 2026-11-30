@@ -1,0 +1,100 @@
+/* Базовые настройки страницы (Урок 15–16) */
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9fb;
+    color: #333;
+}
+
+/* Центрированный контейнер фиксированной ширины (Урок 16) */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 25px;
+    border: 1px solid #e0e0e0;
+}
+
+/* Шапка с относительным позиционированием для бейджа (Урок 15) */
+header {
+    position: relative;
+    border-bottom: 2px solid #4a90e2;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: #4a90e2;
+    color: #fff;
+    padding: 4px 10px;
+    font-size: 12px;
+}
+
+/* Блочная вёрстка с обтеканием float (Урок 15–16) */
+.sidebar {
+    float: left;
+    width: 220px;
+    background-color: #f1f5f9;
+    padding: 15px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #d9e2ec;
+}
+
+.content {
+    margin-left: 260px; /* Отступ под левую колонку */
+    margin-bottom: 20px;
+}
+
+/* Отмена обтекания перед таблицей (Урок 15) */
+.clear {
+    clear: both;
+}
+
+/* Оформление таблицы (Урок 13–14) */
+table {
+    width: 100%;
+    border-collapse: collapse; /* Единые рамки */
+    margin-top: 15px;
+}
+
+caption {
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: left;
+}
+
+thead {
+    background-color: #4a90e2;
+    color: #ffffff;
+}
+
+/* Чередование цвета строк (Урок 13) */
+tbody tr:nth-child(even) {
+    background-color: #f4f7fa;
+}
+
+tfoot {
+    background-color: #eef2f6;
+    font-weight: bold;
+}
+
+footer {
+    margin-top: 25px;
+    padding-top: 10px;
+    border-top: 1px solid #e0e0e0;
+    text-align: center;
+    font-size: 13px;
+    color: #777;
+}

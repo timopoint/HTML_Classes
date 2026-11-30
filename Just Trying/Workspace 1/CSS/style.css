@@ -1,0 +1,42 @@
+*{
+    padding: 0;
+    margin: 0;
+    border-collapse: collapse;
+}
+
+body{
+    min-width: 300;
+}
+
+header{
+    border: 2px solid indigo;
+    border-radius: 8px;  
+    margin: 5px;
+    align-items: top;
+    display: flex;
+}
+
+header table tr .menu{
+    border-right: 2px solid indigo;
+}
+
+.Header-Title{
+    width: max-content;
+    padding: 10px;
+}
+
+.Header-Title h1{
+    color: blueviolet;
+}
+
+.Header-Title h2{
+    color: black;
+}
+
+.Header-Menu table tr td{
+    padding-left: 5px;
+    padding-right: 5px;
+    color: darkviolet;
+    font-size: 22;
+}
+

@@ -1,0 +1,25 @@
+<!DOCUMENT html>
+    <html>
+
+    <head>
+        <title> About us Page </title>
+        <link rel="stylesheet" href="CSS/style.css">
+        <link rel="icon" href="Images/Icons/image.png" type="image/png">
+    </head>
+
+    <body>
+        <div id="header-placeholder"></div>
+
+        <script>
+            fetch('./System/header.html')
+                .then(response => response.text())
+                .then(html => {
+                    document.getElementById('header-placeholder').innerHTML = html;
+                });
+        </script>
+
+    </body>
+
+
+
+    </html>

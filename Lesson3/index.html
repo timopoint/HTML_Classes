@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Классная работа — Уроки 13–16</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<div class="container">
+    <!-- Шапка страницы -->
+    <header>
+        <h1>Учебный портал</h1>
+        <p>Практика по HTML5 и CSS3</p>
+        <span class="badge">Уроки 13–16</span>
+    </header>
+
+    <!-- Двухколоночный макет на float -->
+    <aside class="sidebar">
+        <h3>Навигация</h3>
+        <p >• Расписание занятий</p>
+        <p >• Список групп</p>
+        <p >• Материалы уроков</p>
+    </aside>
+
+    <main class="content">
+        <h2>О курсе</h2>
+        <p>
+            На этом занятии мы объединили блочную вёрстку с помощью свойств 
+            <code>float</code> и <code>position</code>, а также создали семантическую 
+            таблицу с объединением ячеек.
+        </p>
+    </main>
+
+    <div class="clear"></div>
+
+    <!-- Семантическая таблица (Урок 13–14) -->
+    <table>
+        <caption>Расписание занятий на неделю</caption>
+        <thead>
+            <tr>
+                <th>День недели</th>
+                <th>Предмет</th>
+                <th>Аудитория</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <!-- Объединение по вертикали (rowspan) -->
+                <td rowspan="2">Понедельник</td>
+                <td>HTML5: Таблицы и формы</td>
+                <td>Каб. 101</td>
+            </tr>
+            <tr>
+                <td>CSS3: Блочная модель</td>
+                <td>Каб. 102</td>
+            </tr>
+            <tr>
+                <td>Среда</td>
+                <td>Позиционирование элементов</td>
+                <td>Каб. 101</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <!-- Объединение по горизонтали (colspan) -->
+                <td colspan="2">Всего занятий в неделю:</td>
+                <td>3 пары</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <footer>
+        Компьютерная Академия TOP • Классная работа
+    </footer>
+</div>
+
+</body>
+</html>
