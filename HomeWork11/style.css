@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-transform: uppercase;
+}
+
+/* Цвета блоков по макету */
+.header { background-color: #101626; color: #ffffff; }
+.menu   { background-color: #ef424c; color: #ffffff; }
+.hero   { background-color: #4c86c6; color: #ffffff; }
+.main   { background-color: #213248; color: #ffffff; }
+.banner { background-color: #fdd168; color: #222222; }
+.extra  { background-color: #4bb896; color: #222222; }
+.image  { background-color: #c1e3eb; color: #222222; }
+
+/* ==========================================
+   1. MOBILE (по умолчанию, ширина до 600px)
+   ========================================== */
+.grid-layout {
+  display: grid;
+  min-height: 100vh;
+  grid-template-columns: 1fr;
+  grid-template-rows: 60px 60px 180px 180px 120px 120px 120px;
+  grid-template-areas:
+    "header"
+    "menu"
+    "hero"
+    "main"
+    "banner"
+    "extra"
+    "image";
+}
+
+.header { grid-area: header; }
+.menu   { grid-area: menu; }
+.hero   { grid-area: hero; }
+.main   { grid-area: main; }
+.banner { grid-area: banner; }
+.extra  { grid-area: extra; }
+.image  { grid-area: image; }
+
+/* ==========================================
+   2. TABLET (ширина от 601px до 1024px)
+   ========================================== */
+@media (min-width: 601px) {
+  .grid-layout {
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 60px 260px 220px 110px 110px;
+    grid-template-areas:
+      "header header header"
+      "hero   hero   hero"
+      "menu   main   main"
+      "menu   banner banner"
+      "menu   extra  image";
+  }
+}
+
+/* ==========================================
+   3. DESKTOP (ширина от 1025px и выше)
+   ========================================== */
+@media (min-width: 1025px) {
+  .grid-layout {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 60px 380px 130px 130px 110px;
+    grid-template-areas:
+      "header menu   menu   menu"
+      "hero   hero   hero   hero"
+      "main   main   .      image"
+      "main   main   .      extra"
+      "banner banner banner banner";
+  }
+}

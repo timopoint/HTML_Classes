@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Домашнее задание №20 — Flexbox</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Пункты 1–4: Flex-контейнер с 10 элементами -->
+  <section class="section">
+    <h2>Задания 1–4: Flex-контейнер (10 элементов)</h2>
+    <div class="flex-demo">
+      <div class="flex-item">1</div>
+      <div class="flex-item">2</div>
+      <div class="flex-item">3</div>
+      <div class="flex-item">4</div>
+      <div class="flex-item">5</div>
+      <div class="flex-item">6</div>
+      <div class="flex-item">7</div>
+      <div class="flex-item">8</div>
+      <div class="flex-item">9</div>
+      <div class="flex-item">10</div>
+    </div>
+  </section>
+
+  <!-- Пункт 5: 16 карточек товаров фиксированной ширины -->
+  <section class="section">
+    <h2>Задание 5: Карточки товаров (16 шт.)</h2>
+    <div class="cards-container">
+      
+      <!-- Карточка 1 -->
+      <article class="card">
+        <div class="card-image">
+          <img src="https://placeholder.com" alt="Набор из 5 пар невидимых носков">
+          <span class="badge">5 PACK</span>
+        </div>
+        <div class="card-swatches">
+          <span class="swatch black active"></span>
+          <span class="swatch white"></span>
+          <span class="swatch grey"></span>
+          <button class="wishlist-btn" type="button" aria-label="В избранное">&#9825;</button>
+        </div>
+        <h3 class="card-title">Набор из 5 пар невидимых носк...</h3>
+        <div class="card-price">890,00 руб.</div>
+        <div class="card-color">Черный/белый/<br>серый</div>
+        <select class="card-size" aria-label="Выбор размера">
+          <option value="38-41">EU 38-41</option>
+          <option value="42-45">EU 42-45</option>
+        </select>
+        <button class="add-btn" type="button">ДОБАВИТЬ В КОРЗИНУ</button>
+      </article>
+
+      <!-- Карточка 2 -->
+      <article class="card">
+        <div class="card-image">
+          <img src="https://placeholder.com" alt="Набор из 5 пар невидимых носков">
+          <span class="badge">5 PACK</span>
+        </div>
+        <div class="card-swatches">
+          <span class="swatch black active"></span>
+          <span class="swatch white"></span>
+          <span class="swatch grey"></span>
+          <button class="wishlist-btn" type="button" aria-label="В избранное">&#9825;</button>
+        </div>
+        <h3 class="card-title">Набор из 5 пар невидимых носк...</h3>
+        <div class="card-price">890,00 руб.</div>
+        <div class="card-color">Черный/белый/<br>серый</div>
+        <select class="card-size" aria-label="Выбор размера">
+          <option value="38-41">EU 38-41</option>
+          <option value="42-45">EU 42-45</option>
+        </select>
+        <button class="add-btn" type="button">ДОБАВИТЬ В КОРЗИНУ</button>
+      </article>
+
+      <!-- Карточка 3 -->
+      <article class="card">
+        <div class="card-image">
+          <img src="https://placeholder.com" alt="Набор из 5 пар невидимых носков">
+          <span class="badge">5 PACK</span>
+        </div>
+        <div class="card-swatches">
+          <span class="swatch black active"></span>
+          <span class="swatch white"></span>
+          <span class="swatch grey"></span>
+          <button class="wishlist-btn" type="button" aria-label="В избранное">&#9825;</button>
+        </div>
+        <h3 class="card-title">Набор из 5 пар невидимых носк...</h3>
+        <div class="card-price">890,00 руб.</div>
+        <div class="card-color">Черный/белый/<br>серый</div>
+        <select class="card-size" aria-label="Выбор размера">
+          <option value="38-41">EU 38-41</option>
+          <option value="42-45">EU 42-45</option>
+        </select>
+        <button class="add-btn" type="button">ДОБАВИТЬ В КОРЗИНУ</button>
+      </article>
+
+      <!-- Карточка 4 -->
+      <article class="card">
+        <div class="card-image">
+          <img src="https://placeholder.com" alt="Набор из 5 пар невидимых носков">
+          <span class="badge">5 PACK</span>
+        </div>
+        <div class="card-swatches">
+          <span class="swatch black active"></span>
+          <span class="swatch white"></span>
+          <span class="swatch grey"></span>
+          <button class="wishlist-btn" type="button" aria-label="В избранное">&#9825;</button>
+        </div>
+        <h3 class="card-title">Набор из 5 пар невидимых носк...</h3>
+        <div class="card-price">890,00 руб.</div>
+        <div class="card-color">Черный/белый/<br>серый</div>
+        <select class="card-size" aria-label="Выбор размера">
+          <option value="38-41">EU 38-41</option>
+          <option value="42-45">EU 42-45</option>
+        </select>
+        <button class="add-btn" type="button">ДОБАВИТЬ В КОРЗИНУ</button>
+      </article>
+
+      <!-- Карточки 5–16 (продублируйте блок <article class="card">...</article> ещё 12 раз) -->
+      <article class="card">
+        <div class="card-image">
+          <img src="https://placeholder.com" alt="Набор из 5 пар невидимых носков">
+          <span class="badge">5 PACK</span>
+        </div>
+        <div class="card-swatches">
+          <span class="swatch black active"></span>
+          <span class="swatch white"></span>
+          <span class="swatch grey"></span>
+          <button class="wishlist-btn" type="button" aria-label="В избранное">&#9825;</button>
+        </div>
+        <h3 class="card-title">Набор из 5 пар невидимых носк...</h3>
+        <div class="card-price">890,00 руб.</div>
+        <div class="card-color">Черный/белый/<br>серый</div>
+        <select class="card-size" aria-label="Выбор размера">
+          <option value="38-41">EU 38-41</option>
+          <option value="42-45">EU 42-45</option>
+        </select>
+        <button class="add-btn" type="button">ДОБАВИТЬ В КОРЗИНУ</button>
+      </article>
+
+      <article class="card">
+        <div class="card-image">
+          <img src="https://placeholder.com" alt="Набор из 5 пар невидимых носков">
+          <span class="badge">5 PACK</span>
+        </div>
+        <div class="card-swatches">
+          <span class="swatch black active"></span>
+          <span class="swatch white"></span>
+          <span class="swatch grey"></span>
+          <button class="wishlist-btn" type="button" aria-label="В избранное">&#9825;</button>
+        </div>
+        <h3 class="card-title">Набор из 5 пар невидимых носк...</h3>
+        <div class="card-price">890,00 руб.</div>
+        <div class="card-color">Черный/белый/<br>серый</div>
+        <select class="card-size" aria-label="Выбор размера">
+          <option value="38-41">EU 38-41</option>
+          <option value="42-45">EU 42-45</option>
+        </select>
+        <button class="add-btn" type="button">ДОБАВИТЬ В КОРЗИНУ</button>
+      </article>
+
+      <article class="card">
+        <div class="card-image">
+          <img src="https://placeholder.com" alt="Набор из 5 пар невидимых носков">
+          <span class="badge">5 PACK</span>
+        </div>
+        <div class="card-swatches">
+          <span class="swatch black active"></span>
+          <span class="swatch white"></span>
+          <span class="swatch grey"></span>
+          <button class="wishlist-btn" type="button" aria-label="В избранное">&#9825;</button>
+        </div>
+        <h3 class="card-title">Набор из 5 пар невидимых носк...</h3>
+        <div class="card-price">890,00 руб.</div>
+        <div class="card-color">Черный/белый/<br>серый</div>
+        <select class="card-size" aria-label="Выбор размера">
+          <option value="38-41">EU 38-41</option>
+          <option value="42-45">EU 42-45</option>
+        </select>
+        <button class="add-btn" type="button">ДОБАВИТЬ В КОРЗИНУ</button>
+      </article>
+
+      <article class="card">
+        <div class="card-image">
+          <img src="https://placeholder.com" alt="Набор из 5 пар невидимых носков">
+          <span class="badge">5 PACK</span>
+        </div>
+        <div class="card-swatches">
+          <span class="swatch black active"></span>
+          <span class="swatch white"></span>
+          <span class="swatch grey"></span>
+          <button class="wishlist-btn" type="button" aria-label="В избранное">&#9825;</button>
+        </div>
+        <h3 class="card-title">Набор из 5 пар невидимых носк...</h3>
+        <div class="card-price">890,00 руб.</div>
+        <div class="card-color">Черный/белый/<br>серый</div>
+        <select class="card-size" aria-label="Выбор размера">
+          <option value="38-41">EU 38-41</option>
+          <option value="42-45">EU 42-45</option>
+        </select>
+        <button class="add-btn" type="button">ДОБАВИТЬ В КОРЗИНУ</button>
+      </article>
+
+      <article class="card">
+        <div class="card-image">
+          <img src="https://placeholder.com" alt="Набор из 5 пар невидимых носков">
+          <span class="badge">5 PACK</span>
+        </div>
+        <div class="card-swatches">
+          <span class="swatch black active"></span>
+          <span class="swatch white"></span>
+          <span class="swatch grey"></span>
+          <button class="wishlist-btn" type="button" aria-label="В избранное">&#9825;</button>
+        </div>
+        <h3 class="card-title">Набор из 5 пар невидимых носк...</h3>
+        <div class="card-price">890,00 руб.</div>
+        <div class="card-color">Черный/белый/<br>серый</div>
+        <select class="card-size" aria-label="Выбор размера">
+          <option value="38-41">EU 38-41</option>
+          <option value="42-45">EU 42-45</option>
+        </select>
+        <button class="add-btn" type="button">ДОБАВИТЬ В КОРЗИНУ</button>
+      </article>
+
+      <article class="card">
+        <div class="card-image">
+          <img src="https://placeholder.com" alt="Набор из 5 пар невидимых носков">
+          <span class="badge">5 PACK</span>
+        </div>
+        <div class="card-swatches">
+          <span class="swatch black active"></span>
+          <span class="swatch white"></span>
+          <span class="swatch grey"></span>
+          <button class="wishlist-btn" type="button" aria-label="В избранное">&#9825;</button>
+        </div>
+        <h3 class="card-title">Набор из 5 пар невидимых носк...</h3>
+        <div class="card-price">890,00 руб.</div>
+        <div class="card-color">Черный/белый/<br>серый</div>
+        <select class="card-size" aria-label="Выбор размера">
+          <option value="38-41">EU 38-41</option>
+          <option value="42-45">EU 42-45</option>
+        </select>
+        <button class="add-btn" type="button">ДОБАВИТЬ В КОРЗИНУ</button>
+      </article>
+
+      <article class="card">
+        <div class="card-image">
+          <img src="https://placeholder.com" alt="Набор из 5 пар невидимых носков">
+          <span class="badge">5 PACK</span>
+        </div>
+        <div class="card-swatches">
+          <span class="swatch black active"></span>
+          <span class="swatch white"></span>
+          <span class="swatch grey"></span>
+          <button class="wishlist-btn" type="button" aria-label="В избранное">&#9825;</button>
+        </div>
+        <h3 class="card-title">Набор из 5 пар невидимых носк...</h3>
+        <div class="card-price">890,00 руб.</div>
+        <div class="card-color">Черный/белый/<br>серый</div>
+        <select class="card-size" aria-label="Выбор размера">
+          <option value="38-41">EU 38-41</option>
+          <option value="42-45">EU 42-45</option>
+        </select>
+        <button class="add-btn" type="button">ДОБАВИТЬ В КОРЗИНУ</button>
+      </article>
+
+      <article class="card">
+        <div class="card-image">
+          <img src="https://placeholder.com" alt="Набор из 5 пар невидимых носков">
+          <span class="badge">5 PACK</span>
+        </div>
+        <div class="card-swatches">
+          <span class="swatch black active"></span>
+          <span class="swatch white"></span>
+          <span class="swatch grey"></span>
+          <button class="wishlist-btn" type="button" aria-label="В избранное">&#9825;</button>
+        </div>
+        <h3 class="card-title">Набор из 5 пар невидимых носк...</h3>
+        <div class="card-price">890,00 руб.</div>
+        <div class="card-color">Черный/белый/<br>серый</div>
+        <select class="card-size" aria-label="Выбор размера">
+          <option value="38-41">EU 38-41</option>
+          <option value="42-45">EU 42-45</option>
+        </select>
+        <button class="add-btn" type="button">ДОБАВИТЬ В КОРЗИНУ</button>
+      </article>
+
+      <article class="card">
+        <div class="card-image">
+          <img src="https://placeholder.com" alt="Набор из 5 пар невидимых носков">
+          <span class="badge">5 PACK</span>
+        </div>
+        <div class="card-swatches">
+          <span class="swatch black active"></span>
+          <span class="swatch white"></span>
+          <span class="swatch grey"></span>
+          <button class="wishlist-btn" type="button" aria-label="В избранное">&#9825;</button>
+        </div>
+        <h3 class="card-title">Набор из 5 пар невидимых носк...</h3>
+        <div class="card-price">890,00 руб.</div>
+        <div class="card-color">Черный/белый/<br>серый</div>
+        <select class="card-size" aria-label="Выбор размера">
+          <option value="38-41">EU 38-41</option>
+          <option value="42-45">EU 42-45</option>
+        </select>
+        <button class="add-btn" type="button">ДОБАВИТЬ В КОРЗИНУ</button>
+      </article>
+
+      <article class="card">
+        <div class="card-image">
+          <img src="https://placeholder.com" alt="Набор из 5 пар невидимых носков">
+          <span class="badge">5 PACK</span>
+        </div>
+        <div class="card-swatches">
+          <span class="swatch black active"></span>
+          <span class="swatch white"></span>
+          <span class="swatch grey"></span>
+          <button class="wishlist-btn" type="button" aria-label="В избранное">&#9825;</button>
+        </div>
+        <h3 class="card-title">Набор из 5 пар невидимых носк...</h3>
+        <div class="card-price">890,00 руб.</div>
+        <div class="card-color">Черный/белый/<br>серый</div>
+        <select class="card-size" aria-label="Выбор размера">
+          <option value="38-41">EU 38-41</option>
+          <option value="42-45">EU 42-45</option>
+        </select>
+        <button class="add-btn" type="button">ДОБАВИТЬ В КОРЗИНУ</button>
+      </article>
+
+      <article class="card">
+        <div class="card-image">
+          <img src="https://placeholder.com" alt="Набор из 5 пар невидимых носков">
+          <span class="badge">5 PACK</span>
+        </div>
+        <div class="card-swatches">
+          <span class="swatch black active"></span>
+          <span class="swatch white"></span>
+          <span class="swatch grey"></span>
+          <button class="wishlist-btn" type="button" aria-label="В избранное">&#9825;</button>
+        </div>
+        <h3 class="card-title">Набор из 5 пар невидимых носк...</h3>
+        <div class="card-price">890,00 руб.</div>
+        <div class="card-color">Черный/белый/<br>серый</div>
+        <select class="card-size" aria-label="Выбор размера">
+          <option value="38-41">EU 38-41</option>
+          <option value="42-45">EU 42-45</option>
+        </select>
+        <button class="add-btn" type="button">ДОБАВИТЬ В КОРЗИНУ</button>
+      </article>
+
+      <article class="card">
+        <div class="card-image">
+          <img src="https://placeholder.com" alt="Набор из 5 пар невидимых носков">
+          <span class="badge">5 PACK</span>
+        </div>
+        <div class="card-swatches">
+          <span class="swatch black active"></span>
+          <span class="swatch white"></span>
+          <span class="swatch grey"></span>
+          <button class="wishlist-btn" type="button" aria-label="В избранное">&#9825;</button>
+        </div>
+        <h3 class="card-title">Набор из 5 пар невидимых носк...</h3>
+        <div class="card-price">890,00 руб.</div>
+        <div class="card-color">Черный/белый/<br>серый</div>
+        <select class="card-size" aria-label="Выбор размера">
+          <option value="38-41">EU 38-41</option>
+          <option value="42-45">EU 42-45</option>
+        </select>
+        <button class="add-btn" type="button">ДОБАВИТЬ В КОРЗИНУ</button>
+      </article>
+    </div>
+  </section>
+</body>
+</html>

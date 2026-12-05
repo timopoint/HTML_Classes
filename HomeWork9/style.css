@@ -1,0 +1,177 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f9fa;
+  color: #222222;
+  padding: 24px;
+}
+
+.section {
+  max-width: 1100px;
+  margin: 0 auto 48px auto;
+}
+
+h2 {
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+/* ==========================================
+   Пункты 1–4: Flex-контейнер на 10 элементов
+   ========================================== */
+.flex-demo {
+  display: flex;
+  flex-wrap: wrap;                /* 2. Перенос элементов на новую строку */
+  justify-content: space-between; /* 3. Равномерное распределение по ширине */
+  align-content: space-between;   /* 4. Равномерное пространство между строками */
+  height: 280px;                  /* Высота задана для наглядной работы align-content */
+  padding: 16px;
+  background-color: #ffffff;
+  border: 2px dashed #6c757d;
+}
+
+.flex-item {
+  width: 22%;
+  height: 65px;
+  background-color: #3b5998;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+}
+
+/* ==========================================
+   Пункт 5: Адаптивная сетка из 16 карточек
+   ========================================== */
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around; /* Равномерное распределение карточек в ряду */
+  gap: 20px;
+}
+
+.card {
+  width: 220px; /* Фиксированная ширина по условию */
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-image {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  background-color: #f3efe9;
+  margin-bottom: 10px;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.badge {
+  position: absolute;
+  bottom: 6px;
+  right: 6px;
+  background-color: #ffffff;
+  color: #333333;
+  font-size: 10px;
+  font-weight: bold;
+  padding: 2px 5px;
+  border: 1px solid #dddddd;
+}
+
+/* Выбор цвета и сердечко */
+.card-swatches {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.swatch {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid #cccccc;
+  cursor: pointer;
+}
+
+.swatch.black { background-color: #111111; }
+.swatch.white { background-color: #ffffff; }
+.swatch.grey  { background-color: #9e9e9e; }
+.swatch.active { outline: 2px solid #000000; outline-offset: 1px; }
+
+.wishlist-btn {
+  margin-left: auto;
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #333333;
+}
+
+.card-title {
+  font-size: 13px;
+  font-weight: normal;
+  color: #555555;
+  line-height: 1.3;
+  margin-bottom: 8px;
+}
+
+.card-price {
+  font-size: 14px;
+  font-weight: bold;
+  color: #111111;
+  margin-bottom: 10px;
+}
+
+.card-color {
+  font-size: 13px;
+  color: #444444;
+  line-height: 1.3;
+  margin-bottom: 8px;
+}
+
+.card-size {
+  width: 100%;
+  padding: 6px 4px;
+  border: none;
+  border-bottom: 1px solid #dddddd;
+  background-color: transparent;
+  font-size: 13px;
+  color: #333333;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.add-btn {
+  width: 100%;
+  padding: 9px 8px;
+  background-color: #ffffff;
+  color: #1a5632;
+  border: 1px solid #1a5632;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 0.4px;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.add-btn:hover {
+  background-color: #1a5632;
+  color: #ffffff;
+}

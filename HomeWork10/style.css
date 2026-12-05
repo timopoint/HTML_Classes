@@ -1,0 +1,256 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #555555;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Шапка */
+.header {
+  border-bottom: 1px solid #eeeeee;
+  padding: 28px 0;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: #4a4a4a;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+
+.nav {
+  display: flex;
+  gap: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+}
+
+.nav-link {
+  color: #d96b96;
+  text-decoration: none;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #888888;
+}
+
+/* Основной контент (Desktop по умолчанию) */
+.main {
+  flex: 1;
+  padding: 48px 0;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-lead {
+  font-size: 20px;
+  line-height: 1.5;
+  color: #444444;
+  margin-bottom: 20px;
+}
+
+.accent,
+.accent-link {
+  color: #d96b96;
+  text-decoration: none;
+}
+
+.accent-link:hover {
+  text-decoration: underline;
+}
+
+.hero-desc,
+.hero-cta {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #777777;
+  margin-bottom: 16px;
+}
+
+/* Имитация планшета */
+.hero-media {
+  flex: 0 0 360px;
+  display: flex;
+  justify-content: center;
+}
+
+.tablet-mockup {
+  width: 340px;
+  background-color: #1c1c1c;
+  border-radius: 18px;
+  padding: 20px 18px 28px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+  position: relative;
+}
+
+.tablet-screen {
+  background-color: #ffffff;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+.tablet-screen img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.tablet-button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid #555555;
+  margin: 10px auto 0;
+}
+
+/* Подвал */
+.footer {
+  background-color: #d8d4ce;
+  border-top: 4px solid #c5c0b8;
+  padding: 28px 0 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  line-height: 1.6;
+  color: #666666;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-width: 240px;
+}
+
+.social-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #555555;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.social-icon:hover {
+  background-color: #d96b96;
+}
+
+/* ===================================================
+   Медиа-запрос 1: Планшеты (до 900px)
+   Планшет поднимается наверх, текст переносится вниз
+   =================================================== */
+@media (max-width: 900px) {
+  .hero-inner {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 32px;
+  }
+
+  .hero-media {
+    flex: none;
+    width: 100%;
+  }
+
+  .tablet-mockup {
+    width: 420px;
+    max-width: 100%;
+  }
+}
+
+/* ===================================================
+   Медиа-запрос 2: Небольшие планшеты и крупные смартфоны (до 640px)
+   Колонки футера перестраиваются в вертикальный список
+   =================================================== */
+@media (max-width: 640px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .socials {
+    max-width: 100%;
+  }
+}
+
+/* ===================================================
+   Медиа-запрос 3: Мобильные телефоны (до 420px)
+   Уменьшаем отступы и размер шрифтов под узкий экран
+   =================================================== */
+@media (max-width: 420px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .logo {
+    font-size: 26px;
+  }
+
+  .nav {
+    gap: 14px;
+    font-size: 12px;
+  }
+
+  .main {
+    padding: 28px 0;
+  }
+
+  .hero-lead {
+    font-size: 17px;
+  }
+
+  .tablet-mockup {
+    padding: 12px 10px 18px;
+    border-radius: 12px;
+  }
+}

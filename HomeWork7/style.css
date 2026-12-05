@@ -1,0 +1,37 @@
+body {
+  font-family: "Times New Roman", Georgia, serif;
+  padding: 20px;
+}
+
+.main-table {
+  border: 2px solid #000000;
+  border-collapse: separate;
+  border-spacing: 2px;
+  font-size: 18px;
+}
+
+.main-table caption {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.main-table th,
+.main-table td {
+  border: 1px solid #000000;
+  padding: 6px 10px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.nested-table {
+  width: 100%;
+  border: 1px solid #000000;
+  border-collapse: separate;
+  border-spacing: 2px;
+}
+
+.nested-table th,
+.nested-table td {
+  border: 1px solid #000000;
+  padding: 4px 8px;
+}
