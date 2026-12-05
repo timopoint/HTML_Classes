@@ -2,6 +2,7 @@
     padding: 0;
     margin: 0;
     border-collapse: collapse;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
 body{
@@ -22,9 +23,21 @@ header table tr td.menu{
     border-right: 2px solid indigo;
 }
 
+.Header-Logo{
+    width: 90px;
+}
+
+.Header-Logo img{
+    width: 90px !important;
+    border-radius: 8px;
+}
+
 .Header-Title{
+    display: inline-block;
     width: max-content;
     padding: 10px;
+    /* background-color: lightyellow; */
+    border-radius: 8px;  
 }
 
 .Header-Title h1{
@@ -33,6 +46,10 @@ header table tr td.menu{
 
 .Header-Title h2{
     color: black;
+}
+
+.Header-Menu{
+    display: inline-block;
 }
 
 .Header-Menu table tr td{

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Классная работа: Flexbox, Grid и Формы</title>
+    <!-- Подключение внешнего файла стилей -->
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+
+    <!-- Шапка на Flexbox (Урок №21) -->
+    <header class="header">
+        <div><strong>Мой Сайт</strong></div>
+        <nav class="nav">
+            <a href="#cards">Карточки</a>
+            <a href="#form">Заявка</a>
+        </nav>
+    </header>
+
+    <!-- Сетка на CSS Grid (Уроки №22 и №23) -->
+    <main id="cards" class="grid-container">
+        <div class="card card-wide">
+            <h3>Главный блок (Grid)</h3>
+            <p>Этот блок занимает две колонки на широком экране и одну на узком.</p>
+        </div>
+        <div class="card">
+            <h3>Карточка 1</h3>
+            <p>Элемент адаптивной сетки.</p>
+        </div>
+        <div class="card">
+            <h3>Карточка 2</h3>
+            <p>Элемент адаптивной сетки.</p>
+        </div>
+        <div class="card">
+            <h3>Карточка 3</h3>
+            <p>Элемент адаптивной сетки.</p>
+        </div>
+    </main>
+
+    <!-- Форма HTML5 (Урок №24) -->
+    <section id="form" class="form-box">
+        <h2>Оставить заявку</h2>
+        <form action="/submit" method="post">
+            <div class="form-group">
+                <label for="username">Ваше имя:</label>
+                <input type="text" id="username" name="username" placeholder="Введите имя" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="example@mail.ru" required>
+            </div>
+
+            <div class="form-group">
+                <label for="topic">Выберите тему:</label>
+                <select id="topic" name="topic">
+                    <option value="flexbox">Flexbox</option>
+                    <option value="grid">CSS Grid</option>
+                    <option value="forms">HTML-формы</option>
+                </select>
+            </div>
+
+            <div class="form-group checkbox-group">
+                <input type="checkbox" id="agree" name="agree" value="yes" required>
+                <label for="agree">Согласен с условиями</label>
+            </div>
+
+            <button type="submit">Отправить</button>
+        </form>
+    </section>
+
+</body>
+</html>
