@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Стилизация текста и блоков</title>
+    <link rel="stylesheet" href="task3.css">
+    <!-- Стили для блочных элементов размещены в блоке head -->
+    <style>
+        .card-block {
+            background-color: #ffffff;
+            border: 3px solid #2b6cb0;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 20px auto;
+            max-width: 700px;
+            font-family: Georgia, 'Times New Roman', serif;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .quote-block {
+            background-color: #ebf8ff;
+            border-left: 6px solid #3182ce;
+            padding: 15px 20px;
+            margin-top: 20px;
+            font-size: 18px;
+            color: #2c5282;
+        }
+
+        h1 {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 32px;
+            color: #1a365d;
+            border-bottom: 2px dashed #cbd5e0;
+            padding-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card-block">
+        <h1>Заметки о путешествиях</h1>
+        <p style="font-size: 17px; line-height: 1.7;">
+            Каждая поездка открывает <span style="background-color: #fefcbf; color: #744210; padding: 2px 6px; border-radius: 4px; font-weight: bold;">новые горизонты</span> и меняет взгляд на привычные вещи. 
+            Особенно запоминаются маршруты, где сочетаются <em style="color: #2b6cb0; font-size: 19px; border-bottom: 1px solid #2b6cb0;">дикая природа</em> и богатая история.
+        </p>
+
+        <div class="quote-block">
+            «Путешествовать — значит жить» — <strong style="color: #e53e3e; font-family: Arial, sans-serif; letter-spacing: 1px;">Ханс Кристиан Андерсен</strong>.
+        </div>
+    </div>
+</body>
+</html>
