@@ -62,6 +62,12 @@ figcaption {
     background: #000;
 }
 
+.video-wrapper video {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 .site-footer {
     text-align: center;
     padding: 15px;

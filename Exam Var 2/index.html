@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Экзаменационные задания — Вариант 2</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f4f8;
+            color: #2d3748;
+            margin: 0;
+            padding: 40px 20px;
+            line-height: 1.6;
+        }
+
+        .page {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            color: #1a365d;
+            text-align: center;
+            margin-bottom: 8px;
+            border-bottom: 2px solid #3182ce;
+            padding-bottom: 12px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #4a5568;
+            margin: 0 0 35px;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            flex: 0 0 calc((100% - 40px) / 3);
+            background: #ffffff;
+            border-radius: 12px;
+            border-top: 4px solid #3182ce;
+            padding: 22px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+            display: flex;
+            flex-direction: column;
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.15s, box-shadow 0.15s;
+        }
+
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+        }
+
+        .card-number {
+            font-size: 0.8em;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #3182ce;
+        }
+
+        .card h2 {
+            font-size: 1.1em;
+            color: #1a365d;
+            margin: 6px 0 8px;
+        }
+
+        .card p {
+            margin: 0;
+            font-size: 0.92em;
+            color: #4a5568;
+            flex-grow: 1;
+        }
+
+        .card-files {
+            margin-top: 14px;
+            font-size: 0.85em;
+            color: #718096;
+            word-break: break-word;
+        }
+
+        @media (max-width: 900px) {
+            .card {
+                flex: 0 0 calc((100% - 20px) / 2);
+            }
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 25px 15px;
+            }
+            .card {
+                flex: 0 0 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <h1>Экзаменационные задания по веб-разработке</h1>
+        <p class="subtitle">Урок №35–36 / Вариант 2 — исправленная версия</p>
+
+        <div class="cards">
+            <a class="card" href="task1.html" target="_blank" rel="noopener">
+                <span class="card-number">Задание 1</span>
+                <h2>Страница о путешествии</h2>
+                <p>Заголовки, абзацы, изображение и видео, оформленные внешним CSS.</p>
+                <span class="card-files">task1.html · task1.css</span>
+            </a>
+
+            <a class="card" href="task2.html" target="_blank" rel="noopener">
+                <span class="card-number">Задание 2</span>
+                <h2>Семантические элементы HTML5</h2>
+                <p>header, nav, main, section, article, figure, footer с комментариями.</p>
+                <span class="card-files">task2.html · task2.css</span>
+            </a>
+
+            <a class="card" href="task3.html" target="_blank" rel="noopener">
+                <span class="card-number">Задание 3</span>
+                <h2>Стилизация текста и блоков</h2>
+                <p>Стили блоков в head, инлайн-стили только у строчных элементов.</p>
+                <span class="card-files">task3.html</span>
+            </a>
+
+            <a class="card" href="task4.html" target="_blank" rel="noopener">
+                <span class="card-number">Задание 4</span>
+                <h2>Макет на Flexbox</h2>
+                <p>Меню и шесть карточек: 3 колонки, 2 — на планшете, 1 — на телефоне.</p>
+                <span class="card-files">task4.html · task4.css</span>
+            </a>
+
+            <a class="card" href="task5.html" target="_blank" rel="noopener">
+                <span class="card-number">Задание 5</span>
+                <h2>Форма регистрации</h2>
+                <p>Четыре поля, валидация HTML5 и проверка совпадения паролей.</p>
+                <span class="card-files">task5.html · task5.css</span>
+            </a>
+
+            <a class="card" href="task6.html" target="_blank" rel="noopener">
+                <span class="card-number">Задание 6</span>
+                <h2>Адаптивный дизайн с Bootstrap</h2>
+                <p>Сворачиваемое меню и блок о поездке на сетке Bootstrap 5.</p>
+                <span class="card-files">task6.html · task6.css</span>
+            </a>
+
+            <a class="card" href="task7.html" target="_blank" rel="noopener">
+                <span class="card-number">Задание 7</span>
+                <h2>Таблицы и списки</h2>
+                <p>Таблица из пяти посещённых мест и нумерованный список планов.</p>
+                <span class="card-files">task7.html · task7.css</span>
+            </a>
+        </div>
+    </div>
+</body>
+</html>

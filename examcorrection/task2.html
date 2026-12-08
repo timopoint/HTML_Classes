@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Семантическая верстка — Карелия</title>
+    <!-- Все стили страницы вынесены во внешний файл task2.css -->
+    <link rel="stylesheet" href="task2.css">
+</head>
+<body>
+    <!-- header — вводная шапка страницы, содержащая главный заголовок и навигацию -->
+    <header class="site-header">
+        <h1>Путешествие в сказочную Карелию</h1>
+        <!-- nav — блок основной навигации по разделам страницы -->
+        <nav class="main-nav">
+            <a href="#ruskeala">Рускеала</a>
+            <a href="#video">Видеозарисовка</a>
+        </nav>
+    </header>
+
+    <!-- main — главное уникальное содержимое документа, не повторяющееся на других страницах -->
+    <main class="container">
+        <!-- section — тематически связанный блок о конкретной локации -->
+        <section id="ruskeala">
+            <h2>Горный парк «Рускеала»</h2>
+            <!-- article — самостоятельная смысловая единица (заметка о парке), которую можно перенести в другое место -->
+            <article>
+                <p>Мраморный каньон с изумрудной водой поражает своей масштабностью. Раньше здесь добывали мрамор для дворцов Санкт-Петербурга, а сегодня это одно из самых живописных мест России.</p>
+                <!-- figure связывает изображение с его подписью, figcaption содержит саму подпись -->
+                <figure>
+                    <img src="ruskeala.jpg" alt="Мраморный каньон" class="travel-img">
+                    <figcaption>Вид на скалы и воду в горном парке «Рускеала»</figcaption>
+                </figure>
+            </article>
+        </section>
+
+        <!-- section — отдельный смысловой блок с мультимедиа -->
+        <section id="video">
+            <h3>Атмосфера северной природы</h3>
+            <p>Посмотрите небольшое видео, передающее спокойствие и величие природы:</p>
+            <div class="video-wrapper">
+                <video controls preload="metadata">
+                    <source src="karelia.mp4" type="video/mp4">
+                    Ваш браузер не поддерживает видео.
+                </video>
+            </div>
+        </section>
+    </main>
+
+    <!-- footer — нижняя часть страницы с информацией о правах на контент -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Дневник путешествий. Все права защищены.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,57 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #2d3748;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    color: #1a365d;
+    text-align: center;
+    border-bottom: 2px solid #3182ce;
+    padding-bottom: 10px;
+}
+
+h2, h3 {
+    color: #2b6cb0;
+    margin-top: 25px;
+}
+
+.intro {
+    font-size: 1.1em;
+    color: #4a5568;
+}
+
+.travel-img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 15px 0;
+    display: block;
+    background-color: #cbd5e0;
+    min-height: 200px;
+}
+
+.video-wrapper {
+    margin-top: 15px;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #000;
+}
+
+.video-wrapper video {
+    display: block;
+    width: 100%;
+    height: auto;
+}

@@ -49,3 +49,9 @@ h2, h3 {
     overflow: hidden;
     background: #000;
 }
+
+.video-wrapper video {
+    display: block;
+    width: 100%;
+    height: auto;
+}
