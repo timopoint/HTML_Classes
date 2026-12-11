@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Динамические стили LESS — ночной режим</title>
+  <link rel="stylesheet" href="css/dynamic-styles-night.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <h1>Динамические стили на LESS</h1>
+      <p>Ночной режим: @mode = night, @main-color = #dc3545</p>
+    </header>
+
+    <main class="card">
+      <h2>Как это работает</h2>
+      <p>Тот же <code>dynamic-styles.less</code>: перед импортом переменная <code>@mode</code> получила значение <code>night</code>.</p>
+      <p>Функция <code>if((@mode = night), ...)</code> заменила основной цвет на красный, фон — на тёмный.</p>
+      <p class="muted">Вернуться к светлой теме: <a href="index.html">светлый режим</a>.</p>
+
+      <div class="btn-row">
+        <button class="btn" type="button">Основная кнопка</button>
+        <span class="badge">Новое</span>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

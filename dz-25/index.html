@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Details</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="page">
+    <h1 class="page-title">Registration Details</h1>
+
+    <form id="registration-form" class="registration-form" novalidate>
+      <div class="field" data-field>
+        <label for="university">University</label>
+        <div class="control">
+          <select id="university" name="university" required>
+            <option value="">- - select - -</option>
+            <option value="msu">Moscow State University</option>
+            <option value="spbu">Saint Petersburg State University</option>
+            <option value="hse">Higher School of Economics</option>
+            <option value="mfti">MIPT</option>
+            <option value="other">Other</option>
+          </select>
+          <p class="error-message" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="field" data-field>
+        <label for="institute">Institute</label>
+        <div class="control">
+          <select id="institute" name="institute" required>
+            <option value="">- - select - -</option>
+            <option value="it">Institute of Information Technologies</option>
+            <option value="math">Institute of Mathematics</option>
+            <option value="physics">Institute of Physics</option>
+            <option value="economics">Institute of Economics</option>
+          </select>
+          <p class="error-message" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="field" data-field>
+        <label for="branch">Branch</label>
+        <div class="control">
+          <select id="branch" name="branch" required>
+            <option value="">- - select - -</option>
+            <option value="cse">Computer Science &amp; Engineering</option>
+            <option value="it">Information Technology</option>
+            <option value="ece">Electronics &amp; Communication</option>
+            <option value="me">Mechanical Engineering</option>
+            <option value="ce">Civil Engineering</option>
+          </select>
+          <p class="error-message" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="field" data-field>
+        <label for="degree">Degree</label>
+        <div class="control">
+          <select id="degree" name="degree" required>
+            <option value="">select--</option>
+            <option value="btech">B.Tech</option>
+            <option value="mtech">M.Tech</option>
+            <option value="bca">BCA</option>
+            <option value="mca">MCA</option>
+            <option value="bsc">B.Sc</option>
+          </select>
+          <p class="error-message" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="field" data-field>
+        <label for="cpi">Average CPI</label>
+        <div class="control">
+          <input type="number" id="cpi" name="cpi" min="0" max="10" step="0.01"
+                 placeholder="e.g. 8.45" required>
+          <p class="error-message" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="field" data-field>
+        <label for="experience">Experience</label>
+        <div class="control">
+          <select id="experience" name="experience" required>
+            <option value="">- - select - -</option>
+            <option value="fresher">Fresher</option>
+            <option value="upto1">Upto 1 Year</option>
+            <option value="1to2">1 - 2 Years</option>
+            <option value="2to3">2 - 3 Years</option>
+            <option value="3plus">3+ Years</option>
+          </select>
+          <p class="error-message" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="field" data-field>
+        <label for="website">Your Website or Blog</label>
+        <div class="control">
+          <input type="url" id="website" name="website" placeholder="https://example.com" required>
+          <p class="error-message" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="submit-button">Submit</button>
+        <p id="form-status" class="form-status" role="status"></p>
+      </div>
+    </form>
+  </main>
+
+  <script src="js/validation.js"></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 16px;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  font-size: 16px;
+  color: #222;
+  background: #f4f6f8;
+}
+
+.page {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 32px 40px 40px;
+  background: #fff;
+  border: 1px solid #dfe3e8;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.page-title {
+  margin: 0 0 28px;
+  font-size: 26px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.field {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 16px;
+  align-items: start;
+  margin-bottom: 18px;
+}
+
+.field label {
+  padding-top: 9px;
+  text-align: right;
+  font-weight: 600;
+  color: #333;
+}
+
+.control {
+  min-width: 0;
+}
+
+.field select,
+.field input {
+  width: 100%;
+  padding: 8px 10px;
+  font: inherit;
+  color: #222;
+  background: #fff;
+  border: 1px solid #b9c2cc;
+  border-radius: 6px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.field select:focus,
+.field input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+.field.is-invalid select,
+.field.is-invalid input {
+  border-color: #d93025;
+  background-color: #fdecea;
+  box-shadow: 0 0 0 3px rgba(217, 48, 37, 0.15);
+}
+
+.field.is-valid select,
+.field.is-valid input {
+  border-color: #1e8e3e;
+  background-color: #e9f7ec;
+}
+
+.error-message {
+  display: none;
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: #d93025;
+}
+
+.field.is-invalid .error-message {
+  display: block;
+}
+
+.actions {
+  margin-top: 28px;
+  text-align: center;
+}
+
+.submit-button {
+  padding: 10px 34px;
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: #2563eb;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.submit-button:hover {
+  background: #1d4ed8;
+}
+
+.submit-button:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.35);
+  outline-offset: 2px;
+}
+
+.form-status {
+  min-height: 20px;
+  margin: 14px 0 0;
+  font-size: 14px;
+  color: #1e8e3e;
+}
+
+.form-status.is-error {
+  color: #d93025;
+}
+
+@media (max-width: 520px) {
+  .page {
+    padding: 24px 18px 28px;
+  }
+
+  .field {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .field label {
+    padding-top: 0;
+    text-align: left;
+  }
+}

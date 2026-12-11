@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Динамические стили LESS — светлая тема</title>
+  <link rel="stylesheet" href="css/dynamic-styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <h1>Динамические стили на LESS</h1>
+      <p>Светлая тема: @mode = light, @main-color = #007bff</p>
+    </header>
+
+    <main class="card">
+      <h2>Как это работает</h2>
+      <p>Цвет заголовка, кнопки и обводки карточки берётся из переменной <code>@main-color</code>.</p>
+      <p>Ширина контейнера задаётся переменной <code>@container-width</code>, тень — миксином <code>.shadow()</code>.</p>
+      <p class="muted">Переключите тему: <a href="night.html">ночной режим</a>.</p>
+
+      <div class="btn-row">
+        <button class="btn" type="button">Основная кнопка</button>
+        <span class="badge">Новое</span>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
